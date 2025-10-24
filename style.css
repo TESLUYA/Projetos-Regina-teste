@@ -1,0 +1,25 @@
+body{
+margin: 0;
+ font-family: 'arial, san-serif';
+ background-color: #f4f6f8;
+ color: #333;
+}
+header{
+    background-color: #1439dc;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+}
+.logo h1{
+margin: 0;
+font-size: 28px
+}
+.logo span{
+    color: #ffcc00;
+}
+
+
+
